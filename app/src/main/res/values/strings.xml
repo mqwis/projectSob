@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мои события</string>
+
+    <!-- Авторизация -->
+    <string name="login_title">Вход</string>
+    <string name="register_title">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_name">Имя</string>
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="action_switch_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="action_switch_to_login">Уже есть аккаунт? Войти</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_network">Нет связи с сервером. Проверьте, что сервер запущен</string>
+    <string name="error_unknown">Что-то пошло не так. Попробуйте ещё раз</string>
+
+    <!-- Список событий -->
+    <string name="title_events">Все события</string>
+    <string name="events_subtitle">Выбирайте, куда пойти, и записывайтесь в один тап</string>
+    <string name="action_menu">Меню</string>
+    <string name="action_back">Назад</string>
+    <string name="login_subtitle">События рядом — в одном приложении</string>
+    <string name="login_hint">Войдите или создайте аккаунт, чтобы записываться на события</string>
+    <string name="action_create_short">Создать</string>
+    <string name="date_unknown_short">—</string>
+    <string name="title_my_events">Мои события</string>
+    <string name="action_create">Создать событие</string>
+    <string name="action_my_events">Мои события</string>
+    <string name="action_logout">Выйти</string>
+    <string name="empty_events">Событий пока нет. Создайте первое!</string>
+    <string name="empty_my_events">Здесь пока пусто</string>
+    <string name="participants_count">Участников: %1$d</string>
+    <string name="creator_label">Организатор: %1$s</string>
+    <string name="joined_label">Вы записаны</string>
+
+    <!-- Мои события -->
+    <string name="tab_created">Созданные мной</string>
+    <string name="tab_joined">Мои записи</string>
+
+    <!-- Детали события -->
+    <string name="title_details">Событие</string>
+    <string name="action_join">Записаться</string>
+    <string name="action_cancel_join">Отменить запись</string>
+    <string name="action_edit">Редактировать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="title_participants">Участники</string>
+    <string name="empty_participants">Пока никто не записался</string>
+    <string name="label_description">Описание</string>
+    <string name="label_place">Место</string>
+    <string name="label_date">Дата и время</string>
+    <string name="label_reminder">Напоминание</string>
+    <string name="reminder_hint">Пришлём уведомление, даже если приложение закрыто</string>
+    <string name="reminder_one_hour">за 1 час</string>
+    <string name="reminder_one_day">за 1 день</string>
+    <string name="reminder_none">без напоминания</string>
+    <string name="reminder_at_start">в момент события</string>
+    <string name="reminder_on_day">в день события</string>
+    <string name="reminder_5_minutes">за 5 минут</string>
+    <string name="reminder_15_minutes">за 15 минут</string>
+    <string name="reminder_30_minutes">за 30 минут</string>
+    <string name="reminder_2_hours">за 2 часа</string>
+    <string name="reminder_2_days">за 2 дня</string>
+    <string name="reminder_week">за неделю</string>
+    <string name="all_day">Весь день</string>
+
+    <!-- Создание и редактирование -->
+    <string name="title_new_event">Новое событие</string>
+    <string name="title_edit_event">Редактирование события</string>
+    <string name="hint_title">Название</string>
+    <string name="hint_description">Описание</string>
+    <string name="hint_place">Место</string>
+    <string name="action_pick_date">Выбрать дату и время</string>
+    <string name="action_change_date">Изменить</string>
+    <string name="pick_date_hint">Нажмите, чтобы выбрать дату, затем время</string>
+    <string name="section_main">Основное</string>
+    <string name="section_when">Когда</string>
+    <string name="action_save">Сохранить</string>
+    <string name="date_not_selected">Дата и время не выбраны</string>
+    <string name="error_fill_title">Введите название события</string>
+    <string name="error_pick_date">Выберите дату и время</string>
+    <string name="event_saved">Событие сохранено</string>
+    <string name="error_not_owner">Редактировать событие может только его автор</string>
+    <string name="error_fill_place">Введите место события</string>
+    <string name="error_end_before_start">Конец должен быть позже начала</string>
+    <string name="action_clear_end">Убрать</string>
+    <string name="end_not_set">Конец не задан — нажмите, чтобы указать</string>
+    <string name="end_value">Конец: %1$s</string>
+    <string name="pick_date_hint_all_day">Выберите день события</string>
+
+    <!-- Диалоги -->
+    <string name="dialog_delete_title">Удалить событие?</string>
+    <string name="dialog_delete_message">Событие и все записи на него будут удалены.</string>
+    <string name="action_yes">Да</string>
+    <string name="action_no">Нет</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_name">Напоминания о событиях</string>
+    <string name="notification_channel_description">Напоминания о событиях, на которые вы записаны</string>
+    <string name="notification_title">Скоро начнётся событие</string>
+    <string name="notification_text">%1$s — %2$s</string>
+    <string name="reminder_permission_missing">Разрешите точные будильники, иначе напоминание может прийти с опозданием</string>
+    <string name="reminder_planned">Напоминание поставлено</string>
+</resources>

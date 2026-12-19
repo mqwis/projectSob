@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Сервер курсового работает по http и запускается на компьютере в локальной сети,
+     IP которого может меняться (DHCP). Поэтому cleartext разрешён приложению целиком. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

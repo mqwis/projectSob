@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная палитра: глубокий индиго -->
+    <color name="indigo_50">#EEF1FF</color>
+    <color name="indigo_100">#DDE3FF</color>
+    <color name="indigo_200">#BAC6FF</color>
+    <color name="indigo_300">#8E9DFF</color>
+    <color name="indigo_500">#3D5AFE</color>
+    <color name="indigo_600">#2A44E0</color>
+    <color name="indigo_800">#1A2A8F</color>
+    <color name="indigo_900">#101B66</color>
+
+    <!-- Тёплый акцент для главных действий -->
+    <color name="amber_500">#FF9E3D</color>
+    <color name="amber_600">#F2871F</color>
+
+    <!-- Нейтральная шкала -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="background">#FFF5F6FA</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="text_primary">#FF1B1D2A</color>
+    <color name="text_secondary">#FF6B7080</color>
+    <color name="text_tertiary">#FF9AA0B0</color>
+    <color name="divider">#FFE6E8F0</color>
+
+    <!-- Статусы -->
+    <color name="joined_green">#FF1E9E6A</color>
+    <color name="joined_green_soft">#FFE3F7EE</color>
+    <color name="danger">#FFE5484D</color>
+
+    <!-- Системные бары -->
+    <color name="status_bar">#FF1A2A8F</color>
+    <color name="status_bar_light">#FFF5F6FA</color>
+
+    <!-- Совместимость со старыми ссылками в теме -->
+    <color name="purple_200">#FFBAC6FF</color>
+    <color name="purple_500">#FF3D5AFE</color>
+    <color name="purple_700">#FF2A44E0</color>
+    <color name="teal_200">#FFFF9E3D</color>
+    <color name="teal_700">#FFF2871F</color>
+</resources>

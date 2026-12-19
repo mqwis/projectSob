@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Круг под инициалы участника. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/indigo_500"
+        android:startColor="@color/indigo_300"
+        android:type="linear" />
+</shape>
