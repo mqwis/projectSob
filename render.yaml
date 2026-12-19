@@ -1,0 +1,39 @@
+# Blueprint Render: база PostgreSQL и веб-сервис из Dockerfile.
+# Render → New + → Blueprint → выбрать репозиторий → Apply.
+databases:
+  - name: cursq-db
+    plan: free
+    databaseName: cursq
+    user: cursq
+
+services:
+  - type: web
+    name: cursq-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: cursq-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: cursq-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: cursq-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: cursq-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: cursq-db
+          property: password
+      # Секрет подписи JWT генерируется Render'ом при создании сервиса.
+      - key: JWT_SECRET
+        generateValue: true

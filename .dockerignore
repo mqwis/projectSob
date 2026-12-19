@@ -1,0 +1,10 @@
+.git
+.gradle
+.idea
+.neo
+.veai
+build
+app
+dist
+local.properties
+server/build
