@@ -15,9 +15,9 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // Адрес компьютера в локальной сети (Wi-Fi), на котором запущен сервер.
-        // Для эмулятора сюда пишут http://10.0.2.2:8080/ — это его 127.0.0.1.
-        buildConfigField("String", "BASE_URL", "\"http://192.168.0.104:8080/\"")
+        // Сервер развёрнут на Render; локально был бы http://192.168.0.104:8080/
+        // (для эмулятора — http://10.0.2.2:8080/).
+        buildConfigField("String", "BASE_URL", "\"https://cursq-server.onrender.com/\"")
     }
 
     buildFeatures {
